@@ -142,23 +142,6 @@ Per seguire bene la dispensa conviene avere familiarità con:
 
 ---
 
-## Metodo di studio consigliato ✍️
-
-In particolare, è utile costruire confronti tra:
-
-- BFS, DFS, UCS e A*;
-- Greedy Best-First e A*;
-- Minimax e Alfa-Beta;
-- ricerca classica e ricerca locale;
-- CSP e ricerca tradizionale;
-- DPLL e WalkSAT;
-- Forward Chaining e Backward Chaining;
-- classificazione e regressione;
-- SVM e KNN;
-- supervised e unsupervised learning.
-
----
-
 ## Nota personale 📝
 
 Questa dispensa è stata costruita come materiale personale di ripasso e riorganizzazione.
