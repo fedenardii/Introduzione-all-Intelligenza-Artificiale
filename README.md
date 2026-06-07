@@ -2,7 +2,6 @@
 
 ## Corso di Intelligenza Artificiale, Ricerca e Machine Learning 🤖
 
----
 
 ## Descrizione
 
